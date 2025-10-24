@@ -175,7 +175,6 @@
     ))
   )
 )
-
 ;; Update conversion rate
 (define-public (update-conversion-rate 
   (from-currency (string-ascii 10)) 
