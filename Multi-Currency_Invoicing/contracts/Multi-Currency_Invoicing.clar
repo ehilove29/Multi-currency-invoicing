@@ -192,7 +192,6 @@
     ))
   )
 )
-
 ;; Create a new invoice
 (define-public (create-invoice
   (recipient principal)
