@@ -26,7 +26,6 @@
     decimal-places: uint
   }
 )
-
 ;; Conversion Rates (relative to base currency STX)
 ;; Rate stored as integer with 6 decimal precision
 ;; Example: 1 USD = 0.5 STX would be stored as 500000
