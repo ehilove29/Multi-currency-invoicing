@@ -39,7 +39,6 @@
     last-updated: uint
   }
 )
-
 ;; Invoice Structure
 (define-map invoices
   { invoice-id: uint }
