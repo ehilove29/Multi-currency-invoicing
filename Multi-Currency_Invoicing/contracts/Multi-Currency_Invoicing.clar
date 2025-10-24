@@ -93,7 +93,6 @@
   { user: principal }
   { count: uint }
 )
-
 ;; Initialize supported currencies
 (map-set supported-currencies { currency: "STX" } { active: true, decimal-places: u6 })
 (map-set supported-currencies { currency: "USD" } { active: true, decimal-places: u2 })
