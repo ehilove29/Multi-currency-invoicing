@@ -165,7 +165,6 @@
 )
 
 ;; Public functions
-
 ;; Add or update a supported currency
 (define-public (add-currency (currency (string-ascii 10)) (decimal-places uint))
   (begin
