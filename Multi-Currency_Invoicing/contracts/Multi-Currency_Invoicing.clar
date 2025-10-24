@@ -73,7 +73,6 @@
   { invoice-id: uint }
   { count: uint }
 )
-
 ;; User Invoice Lists
 (define-map user-issued-invoices
   { user: principal, index: uint }
