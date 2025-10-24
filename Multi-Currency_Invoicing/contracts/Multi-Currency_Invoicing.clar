@@ -57,7 +57,6 @@
     allow-partial-payment: bool
   }
 )
-
 ;; Payment History
 (define-map payment-history
   { invoice-id: uint, payment-index: uint }
